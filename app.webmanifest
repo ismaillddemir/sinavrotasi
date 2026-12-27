@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "Sınav Rotası · 4. Sınıf",
+  "short_name": "Sınav Rotası",
+  "description": "4. Sınıf Proje Okulu Çıkmış Sınav Soruları, Çözümler ve Gelişim Takibi",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "theme_color": "#087769",
+  "background_color": "#f6f8f7",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "small.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}

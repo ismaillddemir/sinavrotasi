@@ -1,0 +1,90 @@
+.solving body{background:#f6faf9;color:#0d302f}
+.solving header{display:none}
+.solving main.wrap{padding:0 0 max(24px,env(safe-area-inset-bottom));width:min(1080px,94%)}
+#solve18,.sList{font-family:Rota,Arial,sans-serif;--accent:#00675b;--edge:#d2dfdf;--mint:#cef6e8}
+#solve18 button,.sList button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+#solve18 button:focus-visible,.sList button:focus-visible{outline:3px solid #ce5900;outline-offset:2px}
+#solve18 .ic{width:20px;height:20px;margin-right:7px}
+.sBar,.sProgress,.sTools,.sZoom,.sNav,.sBrand{display:flex;align-items:center;justify-content:space-between}
+.sBar{height:70px;padding:0 6px;color:#063330}
+.sBrand{font-size:23px;letter-spacing:-1px}
+.sBrand:before{content:"";width:39px;height:41px;background:url(ikon.webp) 6.22% 1.2%/1060% auto;border-radius:50%;margin-right:7px}
+.sBar button{color:var(--accent)}
+.sHero{background:#caf9f3;position:relative;isolation:isolate;overflow:hidden;border-radius:24px;padding:20px 4%;font-size:21px;line-height:1.26;letter-spacing:-.4px}
+.sHero:before{content:"";position:absolute;top:0;bottom:0;right:0;width:74%;background:linear-gradient(90deg,#caf9f3,transparent 43%),url(kalem.webp) right 30%/cover no-repeat;z-index:-1}
+.sHero h1{font-size:36px;line-height:1.15;letter-spacing:-1.4px;max-width:58%;overflow-wrap:anywhere;margin-bottom:4px}
+.sHero b{display:flex;align-items:center;background:white;border-radius:30px;padding:6px 13px;width:max-content;margin-top:12px;font-size:14px;box-shadow:0 2px 6px #15574514}
+.sProgress{margin:12px 6px 8px;flex-wrap:wrap}
+.sProgress h2{margin-right:auto}
+.sProgress button{background:white;padding:0 14px;border-radius:13px;border:1px solid #b6cdca;margin-left:8px}
+.sMark[aria-pressed=true]{background:var(--mint);color:var(--accent)}
+.sProgress .clock{font-variant-numeric:tabular-nums}
+.sTrack{height:7px;border-radius:10px;background:#d3f5e9;margin:0 5px 20px;overflow:hidden}
+.sTrack div{background:linear-gradient(90deg,#007868,#00a286);height:100%;border-radius:10px;min-width:6px}
+.sBoard{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(325px,1fr);gap:22px;align-items:start}
+#solve18 .question,.sSide{background:white;border-radius:20px;border:1px solid var(--edge);padding:0 18px;margin:0;box-shadow:0 5px 20px #184d4306}
+.sTools{border-bottom:1px solid var(--edge);padding:8px 0}
+#solve18 .sourceNo,.sTools strong{margin:0;font-size:16px;color:#25554f}
+.sTools button{color:#075245;background:#d3f8eb;padding:0 14px;border-radius:12px}
+#solve18 .question img{width:100%;height:auto;margin:12px auto;object-fit:contain;max-height:none}
+.sZoom{border-top:1px solid var(--edge);padding:6px 0}
+#solve18 .sZoom .readMore{flex:1;color:#093f3b;background:white;margin:0;border-radius:0;padding:0;font-size:15px;position:relative}
+.sZoom button+button:before{content:"";position:absolute;left:0;height:24px;width:1px;background:var(--edge)}
+.sZoom svg{color:var(--accent)}
+#solve18 .sSide{padding:20px;position:sticky;top:16px}
+#solve18 .answer{position:static;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0;background:none;margin:12px 0 16px}
+#solve18 .answer button{height:59px;font-size:25px;border:1.6px solid #b1c6c6;border-radius:14px;color:#142626;box-shadow:0 2px 3px #082d2810;position:relative}
+#solve18 .answer .sel,#solve18 .answer .good{background:#cefbeb;border-color:#006757;box-shadow:inset 0 0 0 2px #006757;color:#033d35}
+#solve18 .answer .bad{background:#ffe7df;border-color:#bb4228;color:#922c15}
+#solve18 .answer .good:after,#solve18 .answer .bad:after{position:absolute;right:6px;top:2px;font-size:15px;content:'✓'}
+#solve18 .answer .bad:after{content:'×'}
+#solve18 .confirmAnswer{width:100%;background:linear-gradient(115deg,#007966,#00584f);color:#fff;box-shadow:0 3px 6px #00423a14;margin:0;min-height:53px;font-size:19px;border-radius:14px}
+#solve18 .confirmAnswer:disabled{opacity:1;color:#485f5b;background:#e2eeeb;box-shadow:none}
+#solve18 .sNav{margin-top:15px;padding-top:8px;border-top:1px solid var(--edge)}
+.sNav button{font-size:15px;color:var(--accent)}
+.sNav button:nth-child(2){color:#143433}
+#solve18 .sNav button:last-child .ic{margin:0 0 0 5px}
+#solve18 .sFinish{width:100%;color:#536767;font-size:14px}
+.sSide .explain,.sSide .answerFeedback{font:16px/1.55 Arial,sans-serif}
+.sSide summary{font-family:Rota,Arial,sans-serif}
+.sNumbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(58px,1fr));gap:8px;max-height:48vh;overflow:auto;padding:5px}
+.sNumbers button{border:1px solid #b5caca;border-radius:12px}
+.sNumbers .filled{background:#d9f8ed;color:#00584f}
+.sNumbers .waiting{background:#fff0ca;color:#784b00}
+.sNumbers [aria-current]{outline:2px solid #006558;outline-offset:1px}
+@media(hover:hover){#solve18 button:enabled:hover,.sNumbers button:hover{filter:brightness(.95);text-decoration:underline;text-underline-offset:4px}}
+@media(max-width:860px){
+.solving body{background:#fff}
+.solving main.wrap{width:min(96%,630px)}
+.sBar{height:56px;padding:0 8px}
+.sBrand{font-size:20px}.sBrand:before{width:32px;height:34px}
+.sBar button{font-size:14px}
+.sHero{padding:14px 5%;font-size:18px;border-radius:18px}
+.sHero:before{width:100%;background-size:100% 100%,100% 100%;background-image:linear-gradient(90deg,#d6fff6 0%,#d6fff6d9 24%,transparent 62%),url(kalem.webp)}
+.sHero h1{font-size:clamp(23px,6.7vw,32px);line-height:1.08;margin-bottom:3px}
+.sHero b{font-size:13px;padding:5px 11px;margin-top:8px}
+#solve18 .ic{height:18px;width:18px;margin-right:5px}
+.sProgress{margin:6px 6px 5px;min-height:44px}
+.sProgress h2,.sSide h2{font-size:20px}
+.sProgress button{font-size:14px;padding:0 10px}
+.sTrack{height:6px;margin-bottom:14px}
+.sBoard{display:block;margin:0 4px}
+#solve18 .question{padding:0 10px;border-radius:17px}
+.sTools{padding:5px 0}.sTools button{padding:0 11px;font-size:14px}
+#solve18 .sourceNo,.sTools strong{font-size:15px}
+#solve18 .question img{margin:7px auto}
+.sZoom{padding:2px 0}
+#solve18 .sZoom .readMore{font-size:clamp(12px,3.5vw,15px)}
+#solve18 .sSide{position:static;padding:0;margin-top:8px;box-shadow:none;border:none}
+#solve18 .answer{margin:6px 0 13px;gap:8px}
+#solve18 .answer button{height:52px;font-size:24px}
+#solve18 .confirmAnswer{min-height:49px}
+#solve18 .sNav{margin-top:12px;padding-top:4px}
+.sNav button{font-size:14px}
+.sProgress:has(.clock) h2{font-size:16px}
+.sProgress .clock{margin-left:5px}
+}
+@media(max-width:370px){.sBrand{font-size:17px}.sBar button,.sNav button{font-size:13px}.sHero{font-size:16px}.sHero b{font-size:12px}.sProgress button{padding:0 6px;font-size:13px}}
+@media(min-width:861px){.sHero:before{background-position:right top;width:68%}}
+@media(max-width:495px){.sProgress .clock{order:3;margin:0 6px 0 0}.sProgress .sOpt{order:4}.sProgress .sMark{order:1}.sProgress .clock:before{content:'Kalan süre · '}.sProgress:has(.clock)::after{content:'';order:2;width:100%}}
+@media(max-width:860px){#solve18 .answerFeedback{scroll-margin:18px}}
